@@ -1,0 +1,4 @@
+# Aucune dépendance externe requise !
+# TextBee utilise uniquement urllib (inclus dans Python standard)
+# Pour installer les dépendances futures :
+# pip install -r requirements.txt

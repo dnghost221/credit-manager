@@ -1,0 +1,31 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL — GESTCREDIT PRO
+======================================================
+
+Copyright (c) 2025 — Tous droits réservés.
+
+IMPORTANT : Lisez attentivement ce contrat avant d'installer le logiciel.
+
+1. LICENCE D'UTILISATION
+   Ce logiciel est fourni sous licence et non vendu. Votre licence vous autorise
+   à utiliser GestCredit Pro sur UN SEUL ordinateur identifié par votre clé de licence.
+
+2. RESTRICTIONS
+   Il vous est INTERDIT de :
+   - Copier ou distribuer ce logiciel sans autorisation écrite
+   - Transférer votre licence sur un autre ordinateur sans accord du vendeur
+   - Tenter de contourner le système de protection par licence
+   - Décompiler, démonter ou modifier le logiciel
+
+3. TRANSFERT DE LICENCE
+   Un transfert de licence sur un autre ordinateur est possible uniquement
+   avec l'accord du vendeur et peut faire l'objet de frais administratifs.
+
+4. GARANTIE LIMITÉE
+   Ce logiciel est fourni "tel quel". Le vendeur ne garantit pas que le logiciel
+   sera exempt d'erreurs ou fonctionnera sans interruption.
+
+5. RÉSILIATION
+   Ce contrat est résilié automatiquement si vous ne respectez pas ses conditions.
+   En cas de résiliation, vous devez cesser toute utilisation du logiciel.
+
+En installant ce logiciel, vous acceptez les termes de ce contrat.
